@@ -67,7 +67,7 @@ Direct commits to OSP or OOC are detected and opened as PRs back to `Interested-
 | Contributor | Commits |
 |---|---|
 | [@ddebin](https://github.com/ddebin) | 31 |
-| [@Interested-Deving-1896](https://github.com/Interested-Deving-1896) | 26 |
+| [@Interested-Deving-1896](https://github.com/Interested-Deving-1896) | 27 |
 | [@dependabot[bot]](https://github.com/apps/dependabot) | 3 |
 | [@Romain7495](https://github.com/Romain7495) | 1 |
 <!-- AI:end:contributors -->
@@ -87,7 +87,7 @@ _No additional resource files found._
 ## Accessibility
 
 <!-- AI:start:accessibility -->
-No  was found when this README was generated. Check the
+No `accessibility-report.json` was found when this README was generated. Check the
 [Actions tab](https://github.com/Interested-Deving-1896/yaml-sort/actions) for repository-specific checks, and document an
 accessibility status only when a report or workflow provides evidence for it.
 
